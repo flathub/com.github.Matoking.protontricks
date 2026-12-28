@@ -1,4 +1,4 @@
-ALACRITTY_VERSION := v0.17.0
+ALACRITTY_COMMIT := $(shell yq '.modules[] | .. | select(.name?=="alacritty").sources[0].commit' com.github.Matoking.protontricks.yml)
 ALACRITTY_REPO := https://github.com/alacritty/alacritty.git
 
 BUILDER_TOOLS_URL := https://github.com/flatpak/flatpak-builder-tools.git
