@@ -223,6 +223,10 @@ modules:
                 url: https://github.com/alacritty/alacritty.git
                 tag: v0.17.0
                 commit: 94e7c8874e526b1e67b349d9ba30ddf81669119e
+                x-checker-data:
+                  type: anitya
+                  project-id: 98436
+                  tag-template: "v$version"
               - cargo-sources.json
               - type: file
                 path: xterm
